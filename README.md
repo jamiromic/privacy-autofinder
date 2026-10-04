@@ -1,2 +1,2 @@
 # privacy-autofinder
-Page Privacy Policy for Auto Finder App
+The Auto Finder privacy policy has moved to https://autofinder-app.com/privacy.html
